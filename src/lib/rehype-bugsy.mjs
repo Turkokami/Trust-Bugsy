@@ -308,10 +308,10 @@ function polish(nodes, { hero = false } = {}) {
   return out;
 }
 
-// ---- quote form (sent to contact@trustbugsy.com by the shared script) --------
+// ---- quote form (sent to /api/lead, which emails contact@trustbugsy.com) --------
 function quoteForm(title, idp, office = OFFICES['lake-worth-beach']) {
   const f = (name, ph, type = 'text', extra = {}) => el('input', { name, type, placeholder: ph, ariaLabel: ph, ...extra });
-  return el('form', { className: ['quote-form'], dataLeadForm: '', action: 'https://formsubmit.co/contact@trustbugsy.com', method: 'post' }, [
+  return el('form', { className: ['quote-form'], dataLeadForm: '', action: '/api/lead', method: 'post' }, [
     title,
     f('name', 'Name', 'text', { autoComplete: 'name', required: true }),
     el('div', { className: ['qf-row'] }, [f('email', 'Email', 'email', { autoComplete: 'email' }), f('phone', 'Phone', 'tel', { autoComplete: 'tel', required: true })]),

@@ -12,6 +12,6 @@ export default defineConfig({
   site: 'https://trustbugsy.com',
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/thank-you/') })],
   markdown: { rehypePlugins: [rehypeBugsy] },
 });

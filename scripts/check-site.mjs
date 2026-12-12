@@ -16,19 +16,19 @@ for (const [u, h] of pages) {
     try { const g = JSON.parse(m[1]); const ids = g['@graph'].map((n) => n['@id']).filter(Boolean); if (new Set(ids).size !== ids.length) bad.dupId.push(u); } catch { bad.schema.push(u); }
   }
   if ((h.match(/<img(?![^>]*\balt=)[^>]*>/g) || []).length) bad.noAlt.push(u);
-  if (u !== '/' && !u.startsWith('/404') && !/aria-label="Breadcrumb"/.test(h)) bad.crumbs.push(u);
+  if (u !== '/' && !u.startsWith('/404') && u !== '/thank-you/' && !/aria-label="Breadcrumb"/.test(h)) bad.crumbs.push(u);
   const main = h.split('<main')[1]?.split('</main>')[0] || '';
   const all = [...h.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]);
   for (const l of new Set(all)) if (l !== u) inbound.set(l, (inbound.get(l) || 0) + 1);
 }
-const orphan = [...pages.keys()].filter((u) => u !== '/' && !u.startsWith('/404') && !inbound.get(u));
+const orphan = [...pages.keys()].filter((u) => u !== '/' && !u.startsWith('/404') && u !== '/thank-you/' && !inbound.get(u));
 console.log(`pages ${pages.size}`);
 for (const [k, v] of Object.entries(bad)) console.log(`${k}: ${v.length}${v.length ? ' e.g. ' + v.slice(0, 5).join(' ') : ''}`);
 console.log(`no inbound link at all: ${orphan.length}${orphan.length ? ' e.g. ' + orphan.slice(0, 8).join(' ') : ''}`);
 // Inbound from page bodies only (header/footer excluded) — the hub-and-spoke measure.
 const bodyIn = new Map();
 for (const [u, h] of pages) { const main = h.split('<main')[1]?.split('</main>')[0] || ''; for (const l of new Set([...main.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]))) if (l !== u) bodyIn.set(l, (bodyIn.get(l) || 0) + 1); }
-const bodyOrphan = [...pages.keys()].filter((u) => u !== '/' && !u.startsWith('/404') && !bodyIn.get(u));
+const bodyOrphan = [...pages.keys()].filter((u) => u !== '/' && !u.startsWith('/404') && u !== '/thank-you/' && !bodyIn.get(u));
 console.log(`no in-content link: ${bodyOrphan.length}${bodyOrphan.length ? ' e.g. ' + bodyOrphan.slice(0, 8).join(' ') : ''}`);
 // Click depth from home following any link.
 const depth = new Map([['/', 0]]); const q = ['/'];

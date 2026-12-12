@@ -1,0 +1,12 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { business } from '@/data/business';
+const hq = business.locations[0];
+---
+<BaseLayout title="Thank you" description="Thanks for contacting Bugsy’s Pest Solutions. We received your request and will be in touch soon. For anything urgent, call our office." path="/thank-you/" noindex>
+  <div class="wrap prose" style="padding:3rem 16px">
+    <h1>Thanks, we got your request</h1>
+    <p>We’ll be in touch soon. For anything urgent, call <a href={`tel:${hq.phoneE164}`}>{hq.phone}</a>.</p>
+    <p><a href="/">Back to the homepage</a></p>
+  </div>
+</BaseLayout>
