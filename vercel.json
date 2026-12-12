@@ -763,6 +763,206 @@
       "source": "/warehouses-distribution-centers",
       "destination": "/commercial/warehouses-distribution-centers/",
       "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/ant-control/",
+      "destination": "/boca-raton-ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/attic-sanitation/",
+      "destination": "/boca-raton-attic-sanitation/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/bed-bug-extermination/",
+      "destination": "/bed-bug-extermination-boca-raton/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/cockroach-control/",
+      "destination": "/boca-raton-cockroach-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/commercial-pest-control/",
+      "destination": "/boca-raton-commercial-pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/flea-control/",
+      "destination": "/boca-raton-flea-tick-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/insulation-replacement/",
+      "destination": "/boca-raton-attic-insulation/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/mosquito-control/",
+      "destination": "/boca-raton-mosquito-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/rat-control/",
+      "destination": "/boca-raton-rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/residential-pest-control/",
+      "destination": "/boca-raton-residential-pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/spider-control/",
+      "destination": "/boca-raton-spider-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/termite-control/",
+      "destination": "/boca-raton-termite-control/",
+      "permanent": true
+    },
+    {
+      "source": "/boca-raton-fl-pest-control/wasp-control/",
+      "destination": "/boca-raton-bee-wasp-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/ant-control/",
+      "destination": "/lake-worth-beach-ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/attic-sanitation/",
+      "destination": "/lake-worth-beach-attic-sanitation/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/bed-bug-extermination/",
+      "destination": "/bed-bug-extermination/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/bee-control/",
+      "destination": "/lake-worth-beach-bee-wasp-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/cockroach-control/",
+      "destination": "/lake-worth-beach-cockroach-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/flea-control/",
+      "destination": "/lake-worth-beach-flea-tick-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/insulation-removal/",
+      "destination": "/lake-worth-beach-attic-insulation/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/mosquito-control/",
+      "destination": "/lake-worth-beach-mosquito-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/rat-control/",
+      "destination": "/lake-worth-beach-rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/spider-control/",
+      "destination": "/lake-worth-beach-spider-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/termite-control/",
+      "destination": "/lake-worth-beach-termite-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/wasp-control/",
+      "destination": "/lake-worth-beach-bee-wasp-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/ant-control/",
+      "destination": "/ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/attic-sanitation/",
+      "destination": "/attic-sanitation-insulation-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/bed-bug-extermination/",
+      "destination": "/bed-bug-extermination/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/cockroach-control/",
+      "destination": "/cockroach-control-extermination/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/commercial-pest-control/",
+      "destination": "/commercial/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/flea-control/",
+      "destination": "/flea-control-extermination/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/insulation-replacement/",
+      "destination": "/insulation-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/mosquito-control/",
+      "destination": "/mosquito-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/rat-control/",
+      "destination": "/rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/residential-pest-control/",
+      "destination": "/residential-pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/spider-control/",
+      "destination": "/spider-control-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/termite-control/",
+      "destination": "/termite-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pompano-beach-fl-pest-control/wasp-control/",
+      "destination": "/wasp-bee-removal/",
+      "permanent": true
+    },
+    {
+      "source": "/local_service/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/st-lucie-county-pest-control/",
+      "destination": "/port-st-lucie-fl-pest-control/",
+      "permanent": true
     }
   ],
   "headers": [
