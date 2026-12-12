@@ -57,7 +57,8 @@ export const business = {
     youtube: 'https://youtu.be/W0DOiFogFC0',
     writeReview: 'https://g.co/kgs/rtLS9oD',
   },
-  logo: 'https://trustbugsy.com/wp-content/uploads/2026/05/Group-336.webp',
+  // Square B mark, 512px PNG (Google wants a logo of at least 112px).
+  logo: 'https://trustbugsy.com/android-chrome-512x512.png',
   // The full BUGSY'S wordmark block the live header and footer show.
   headerLogo: 'https://trustbugsy.com/wp-content/uploads/2025/03/Group-344.webp',
   // United States Marine Corps emblem shown at the top right of the live header.

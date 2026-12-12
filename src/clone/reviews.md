@@ -1,7 +1,7 @@
 ---
 path: "/reviews/"
 title: "Reviews - Bugsy's Pest Solutions"
-description: "Reviews"
+description: "Read what South Florida homeowners say about Bugsy’s Pest Solutions, the veteran-owned pest control company in Lake Worth Beach and Pompano Beach."
 type: "core"
 h1: "Reviews"
 showH1: true

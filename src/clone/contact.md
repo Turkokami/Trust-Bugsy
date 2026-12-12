@@ -1,7 +1,7 @@
 ---
 path: "/contact/"
 title: "Contact - Bugsy's Pest Solutions"
-description: "Contact"
+description: "Contact Bugsy’s Pest Solutions: call (561) 654-8998 in Lake Worth Beach or (954) 751-1620 in Pompano Beach, or send a quote request online."
 type: "core"
 h1: "Contact"
 showH1: true

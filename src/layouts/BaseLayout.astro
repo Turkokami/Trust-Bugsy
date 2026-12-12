@@ -15,6 +15,7 @@ import Footer from '@/components/Footer.astro';
 import PhoneBar from '@/components/PhoneBar.astro';
 import { business } from '@/data/business';
 import { buildGraph, type Crumb, type Faq } from '@/lib/schema';
+import shareImages from '@/data/share-images.json';
 
 interface Props {
   title: string;
@@ -36,7 +37,12 @@ const canonical = new URL(path, business.url).href;
 const TITLE_MAX = 60;
 const suffixed = `${title} | ${business.shortName}`;
 const fullTitle = /bugsy/i.test(title) || suffixed.length > TITLE_MAX ? title : suffixed;
-const share = image ?? business.heroImage;
+// Social share image: a 1200x630 JPEG made from the page's own image
+// (scripts/make-share-images.py), or the branded default.
+const shareMap = shareImages as Record<string, string>;
+const share = new URL((image && shareMap[image]) || shareMap.default, business.url).href;
+const shareAlt = image && shareMap[image] ? fullTitle : `${business.name}: veteran-owned pest control in South Florida`;
+const ogType = article ? 'article' : 'website';
 const graph = buildGraph({ path, title: fullTitle, description, crumbs, service, faqs, image, article, office: loc.id, city });
 ---
 <!doctype html>
@@ -48,20 +54,33 @@ const graph = buildGraph({ path, title: fullTitle, description, crumbs, service,
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex,follow" />}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={business.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={share} />
+    <meta property="og:image:secure_url" content={share} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={shareAlt} />
+    {article?.published && <meta property="article:published_time" content={article.published} />}
+    {article?.author && <meta property="article:author" content={article.author} />}
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={share} />
+    <meta name="twitter:image:alt" content={shareAlt} />
     <meta name="geo.region" content="US-FL" />
     <meta name="geo.placename" content={`${city ?? loc.city}, Florida`} />
-    <link rel="icon" href={business.logo} type="image/webp" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#000000" />
     <link rel="preconnect" href="https://trustbugsy.com" />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
     {/* Vercel Speed Insights (free tier): first-party page-speed readings, cookieless. */}

@@ -7,7 +7,9 @@
     "dev": "astro dev",
     "build": "node scripts/sitegraph.mjs && astro build && node scripts/split-sitemap.mjs && node scripts/ai-files.mjs --mode static --out dist --robots",
     "preview": "astro preview",
-    "lint:copy": "node scripts/copy-lint.mjs"
+    "lint:copy": "node scripts/copy-lint.mjs",
+    "check:share": "node scripts/check-share.mjs",
+    "check:site": "node scripts/check-site.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.6.0",
