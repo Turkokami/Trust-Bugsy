@@ -51,7 +51,7 @@ Older homes carry drywood and subterranean risk from original wood — inspected
 
 Mature canopy, older construction, and nearby lakes give pests routes a newer home doesn’t have. A recurring perimeter program plus roof-line exclusion and lake-edge mosquito work is what keeps them out.
 
-## Why The Landings & Town Center chooses Bugsy’s
+## Why The Landings & Town Center choose Bugsy’s
 
 Bugsy’s Pest Solutions is a veteran-owned, family-operated company rooted right here in Palm Beach County — not a national franchise routing a truck through your street once a month. When you call, you reach the people who service your home. We’re Florida-licensed, personally accountable for every property in The Landings & Town Center, and built on the Marine Corps values of discipline, integrity, and follow-through.
 

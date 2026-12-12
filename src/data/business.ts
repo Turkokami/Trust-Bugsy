@@ -2,8 +2,10 @@
 // BUSINESS FACTS — every value here is copied from the live trustbugsy.com
 // (footer, header and homepage, read 23 Nov 2026). Nothing is invented.
 // Anything the owner still has to confirm is listed in OWNER-QUESTIONS.md and
-// is NOT rendered (no hours, no licence number, no founding year, no rating
-// count) until it is supplied — Keystone "client-attested standard".
+// is NOT rendered until it is supplied — Keystone "client-attested standard".
+// Client-attested (Kristofer, 11 Dec 2026): Lake Worth Beach is the main
+// office, open 8 am to 5 pm Monday to Friday; the live site's prices and terms
+// are current.
 // ---------------------------------------------------------------------------
 export const business = {
   name: "Bugsy's Pest Solutions",
@@ -31,6 +33,8 @@ export const business = {
       zip: '33460',
       maps: 'https://www.google.com/maps/search/?api=1&query=528+N+G+St+Lake+Worth+Beach+FL+33460',
       county: 'Palm Beach County',
+      main: true,
+      hours: { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:00', label: 'Mon–Fri, 8 am – 5 pm' },
     },
     {
       id: 'pompano-beach',

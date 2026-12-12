@@ -36,6 +36,7 @@ export function buildGraph(opts: {
       // address in the live footer), with the Pompano Beach office as a branch.
       '@type': ['LocalBusiness', 'PestControlService'], '@id': ID.org, name: business.name, url: U + '/',
       email: business.email, telephone: hqLoc.phoneE164, address: postal(hqLoc), hasMap: hqLoc.maps,
+      openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: hqLoc.hours.days, opens: hqLoc.hours.opens, closes: hqLoc.hours.closes }],
       logo: { '@id': ID.logo }, image: business.heroImage, slogan: business.tagline,
       sameAs: [business.social.facebook, business.social.instagram, business.social.google, business.social.youtube],
       founder: { '@id': ID.owner },

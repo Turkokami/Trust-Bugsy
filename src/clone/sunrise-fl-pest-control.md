@@ -1,7 +1,7 @@
 ---
 path: "/sunrise-fl-pest-control/"
 title: "Pest Control & Exterminator in Sunrise, FL | Bugsy's"
-description: "Sunrise is one of Broward County’s most densely populated cities, with a mix of suburban neighborhoods, major retail corridors, and the BB&T Center arena district."
+description: "Sunrise is one of Broward County’s most densely populated cities, with a mix of suburban neighborhoods, major retail corridors, and the Amerant Bank Arena district."
 type: "area"
 h1: "Pest Control in Sunrise, Florida"
 image: "https://trustbugsy.com/wp-content/uploads/2025/03/bugsys-pest-control-residential-commercial-service-e1774427519584.webp"
@@ -12,7 +12,7 @@ faqs: [{"q": "Are HOA communities in Sunrise harder to treat for ants?", "a": "S
 
 ## Professional Pest Control in Sunrise, Florida
 
-Sunrise is one of Broward County’s most densely populated cities, with a mix of suburban neighborhoods, major retail corridors, and the BB&T Center arena district. The city’s irrigation-heavy landscaping and proximity to the Everglades create year-round conditions that support ants, termites, rodents, and mosquitoes. [Bugsy’s Pest Solutions](/) is a veteran-owned pest control company serving Sunrise and all of Broward County. We offer eco-friendly, pet-safe treatments backed by a genuine pest-free guarantee. Call (561) 654-8998 for a free estimate.
+Sunrise is one of Broward County’s most densely populated cities, with a mix of suburban neighborhoods, major retail corridors, and the Amerant Bank Arena district. The city’s irrigation-heavy landscaping and proximity to the Everglades create year-round conditions that support ants, termites, rodents, and mosquitoes. [Bugsy’s Pest Solutions](/) is a veteran-owned pest control company serving Sunrise and all of Broward County. We offer eco-friendly, pet-safe treatments backed by a genuine pest-free guarantee. Call (561) 654-8998 for a free estimate.
 
 ## Pests We Treat in Sunrise
 

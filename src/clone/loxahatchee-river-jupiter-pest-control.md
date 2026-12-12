@@ -53,7 +53,7 @@ Preserve edges push raccoons, opossums, and other wildlife toward homes — trap
 
 Off the Loxahatchee’s tidal water, no-see-ums hit docks and patios hard at dawn and dusk. We treat specifically for them plus mosquitoes on a recurring schedule so your riverfront stays usable.
 
-## Why The Loxahatchee River Neighborhoods chooses Bugsy’s
+## Why The Loxahatchee River Neighborhoods choose Bugsy’s
 
 Bugsy’s Pest Solutions is a veteran-owned, family-operated company rooted right here in Palm Beach County — not a national franchise routing a truck through your street once a month. When you call, you reach the people who service your home. We’re Florida-licensed, personally accountable for every property in The Loxahatchee River Neighborhoods, and built on the Marine Corps values of discipline, integrity, and follow-through.
 

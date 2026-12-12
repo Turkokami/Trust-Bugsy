@@ -44,7 +44,7 @@ Homes within a few blocks of these green areas tend to see higher [rodent activi
 
 ## How to Reach Us From Margate — We Are Just East in Pompano Beach
 
-We are based in [Pompano Beach](/pompano-beach-fl-pest-control/), east of Margate. From Margate, head east on Sample Road or Coconut Creek Parkway into Pompano Beach. The drive is 15–20 minutes with no highway needed.
+Our [Pompano Beach office](/pompano-beach-fl-pest-control/) is east of Margate. From Margate, head east on Sample Road or Coconut Creek Parkway into Pompano Beach. The drive is 15–20 minutes with no highway needed.
 
 We serve all of Margate, including zip codes 33063, 33065, 33068, and 33073. We also serve Coconut Creek, Deerfield Beach, Coral Springs, and the rest of [Broward County](/broward-county-fl-pest-control/) from the same location.
 

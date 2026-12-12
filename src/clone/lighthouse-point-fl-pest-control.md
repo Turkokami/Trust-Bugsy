@@ -48,7 +48,7 @@ Learn more about our [termite control](/termite-control/) and [no-tent termite t
 
 ## How to Reach Us From Lighthouse Point — We Are Just South in Pompano Beach
 
-We are based in [Pompano Beach](/pompano-beach-fl-pest-control/), directly south of Lighthouse Point. Most of our Lighthouse Point service calls are same-day or next-day.
+Our [Pompano Beach office](/pompano-beach-fl-pest-control/) is directly south of Lighthouse Point. Most of our Lighthouse Point service calls are same-day or next-day.
 
 From Lighthouse Point, head south on Federal Highway or Powerline Road into Pompano Beach. No long drives, no out-of-town companies — just a local team that knows [Broward County](/broward-county-fl-pest-control/) pest behavior and gets there fast.
 

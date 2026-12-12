@@ -78,11 +78,31 @@ const graph = buildGraph({ path, title: fullTitle, description, crumbs, service,
       <div class="vm-frame"><iframe title="Bugsy’s Pest Solutions video" src="about:blank" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
     </dialog>
     <script is:inline>
-      document.querySelectorAll('[data-preview-form]').forEach(function (f) {
+      // Quote forms: leads go to contact@trustbugsy.com through FormSubmit.
+      // Without JavaScript the form posts to the same address directly.
+      document.querySelectorAll('[data-lead-form]').forEach(function (f) {
         f.addEventListener('submit', function (e) {
           e.preventDefault();
-          var hp = f.querySelector('[name="secondary_ref"]'); if (hp) hp.value = '';
-          var n = f.querySelector('.form-note'); if (n) n.hidden = false;
+          var n = f.querySelector('.form-note'), btn = f.querySelector('[type="submit"]');
+          var hp = f.querySelector('[name="secondary_ref"]');
+          if (hp && hp.value) { f.innerHTML = '<p class="form-thanks" role="status">Thanks! We got your request and will be in touch soon.</p>'; return; }
+          var data = {};
+          new FormData(f).forEach(function (v, k) { if (k !== 'secondary_ref' && String(v).trim()) data[k] = String(v); });
+          var who = data.name || [data.first_name, data.last_name].filter(Boolean).join(' ') || 'website visitor';
+          data._subject = 'New website request: ' + (data.service || 'quote') + ' from ' + who;
+          data._template = 'table';
+          data._captcha = 'false';
+          if (data.email) data._replyto = data.email;
+          data.page = location.href;
+          if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+          if (n) n.hidden = true;
+          fetch(f.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify(data)
+          }).then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || r.status); }); })
+            .then(function () { f.innerHTML = '<p class="form-thanks" role="status">Thanks! We got your request and will be in touch soon.</p>'; })
+            .catch(function () { if (n) n.hidden = false; if (btn) { btn.disabled = false; btn.textContent = 'Submit'; } });
         });
       });
       // Sliders: arrows, autoplay (paused on hover/focus and for reduced motion).

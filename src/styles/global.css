@@ -136,6 +136,7 @@ h3 { font-size: 1.25rem; }
 .qf-submit { justify-self: center; background: #fff; color: var(--red); border: 0; font: inherit; font-weight: 700; text-transform: uppercase; padding: .75rem 2.6rem; cursor: pointer; }
 .form-note { background: #fff; color: var(--ink) !important; border-radius: 6px; padding: .6rem .8rem; margin: 0; font-size: .9rem; }
 .form-note a { color: var(--red); }
+.form-thanks { background: #fff; color: var(--ink); border-radius: 6px; padding: 1rem; margin: 0; font-weight: 600; }
 
 /* ---------- Banner (city, area, blog and other pages) ---------- */
 .tb-banner { background: linear-gradient(90deg, rgba(214,32,42,.88), rgba(214,32,42,.35)), var(--banner) center/cover; color: #fff; min-height: 260px; display: flex; align-items: center; padding: 3rem 0; }

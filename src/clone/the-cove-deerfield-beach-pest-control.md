@@ -94,7 +94,7 @@ Yes — targeted, family-conscious products applied by licensed techs, with simp
 - [Deerfield Beach (city-wide)](/deerfield-beach-fl-pest-control/)
 - [Deer Creek](/deer-creek-deerfield-beach-pest-control/)
 
-## Protect your The Cove property
+## Protect your property in The Cove
 
 Free, no-pressure quote from a licensed, veteran-owned team local to Deerfield Beach.
 

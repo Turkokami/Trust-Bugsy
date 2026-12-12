@@ -308,10 +308,10 @@ function polish(nodes, { hero = false } = {}) {
   return out;
 }
 
-// ---- quote form (preview only: the shared script stops it sending) ----------
+// ---- quote form (sent to contact@trustbugsy.com by the shared script) --------
 function quoteForm(title, idp, office = OFFICES['lake-worth-beach']) {
   const f = (name, ph, type = 'text', extra = {}) => el('input', { name, type, placeholder: ph, ariaLabel: ph, ...extra });
-  return el('form', { className: ['quote-form'], dataPreviewForm: '', action: '#', method: 'post' }, [
+  return el('form', { className: ['quote-form'], dataLeadForm: '', action: 'https://formsubmit.co/contact@trustbugsy.com', method: 'post' }, [
     title,
     f('name', 'Name', 'text', { autoComplete: 'name', required: true }),
     el('div', { className: ['qf-row'] }, [f('email', 'Email', 'email', { autoComplete: 'email' }), f('phone', 'Phone', 'tel', { autoComplete: 'tel', required: true })]),
@@ -325,11 +325,11 @@ function quoteForm(title, idp, office = OFFICES['lake-worth-beach']) {
     ]),
     honeypot(),
     el('button', { type: 'submit', className: ['qf-submit'] }, ['Submit']),
-    el('p', { className: ['form-note'], hidden: true }, ['This preview isn’t connected to an inbox yet. Please call ', el('a', { href: `tel:${office.tel}` }, [office.phone]), '.']),
+    el('p', { className: ['form-note'], role: 'status', hidden: true }, ['We couldn’t send your request. Please call ', el('a', { href: `tel:${office.tel}` }, [office.phone]), '.']),
   ]);
 }
-// Spam trap: people never see or fill it; the preview script clears it on
-// submit, and a future handler should silently drop any request that has it.
+// Spam trap: people never see or fill it; the shared script silently drops
+// any submission that has it filled.
 const honeypot = () => el('div', { className: ['hp'], ariaHidden: 'true' }, [
   el('label', {}, ['Leave this field empty', el('input', { type: 'text', name: 'secondary_ref', tabIndex: -1, autoComplete: 'off', 'data-1p-ignore': '', 'data-lpignore': 'true', 'data-form-type': 'other' })]),
 ]);

@@ -44,7 +44,7 @@ We offer [termite control](/termite-control/) and [no-tent termite treatment](/n
 
 ## Getting to Oakland Park From Our Pompano Beach Location
 
-We are based in [Pompano Beach](/pompano-beach-fl-pest-control/), directly south of Oakland Park. Most service calls are reachable in under 15 minutes via Powerline Road or Federal Highway heading north.
+Our [Pompano Beach office](/pompano-beach-fl-pest-control/) is directly north of Oakland Park. Most service calls are reachable in under 15 minutes via Powerline Road or Federal Highway heading south.
 
 From Oakland Park, head south on Federal Highway or Powerline Road toward Pompano Beach. No long commutes, no companies driving in from Fort Lauderdale or Miami — just a local [Broward County](/broward-county-fl-pest-control/) team that knows the area. We also serve Wilton Manors, Deerfield Beach, Coral Springs, and Margate.
 

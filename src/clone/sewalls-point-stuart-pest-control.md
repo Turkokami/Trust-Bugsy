@@ -26,7 +26,7 @@ Bugsy’s protects Sewall’s Point’s upscale waterfront estates from the no-s
 
 ## Why Sewall’s Point homes need year-round coverage
 
-Sewall’s Point is a exclusive residential peninsula between the St. Lucie River and the Indian River Lagoon, with water and mangroves on nearly every side. That setting makes no-see-ums and salt-marsh mosquitoes a near-constant, and the seawalls are prime iguana habitat.
+Sewall’s Point is an exclusive residential peninsula between the St. Lucie River and the Indian River Lagoon, with water and mangroves on nearly every side. That setting makes no-see-ums and salt-marsh mosquitoes a near-constant, and the seawalls are prime iguana habitat.
 
 Mature tropical landscaping gives roof rats a route into attics, and termites work the moist, sandy soil. These waterfront estates deserve a discreet, thorough plan tuned to the water and the tides.
 

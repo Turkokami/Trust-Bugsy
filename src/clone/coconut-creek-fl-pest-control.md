@@ -44,7 +44,7 @@ If your home backs up to a retention pond, a greenway, or a landscaped common ar
 
 ## How to Reach Us From Coconut Creek — Serving from Our Pompano Beach Location
 
-We are based in [Pompano Beach](/pompano-beach-fl-pest-control/), southeast of Coconut Creek. From the Coconut Creek Parkway or Sample Road corridor, most addresses are a straight shot south into Pompano Beach — under 20 minutes with no highway needed.
+Our [Pompano Beach office](/pompano-beach-fl-pest-control/) is southeast of Coconut Creek. From the Coconut Creek Parkway or Sample Road corridor, most addresses are a straight shot south into Pompano Beach — under 20 minutes with no highway needed.
 
 We serve Coconut Creek, Margate, Deerfield Beach, Lighthouse Point, and the surrounding [Broward County](/broward-county-fl-pest-control/) area from the same location. Same-day and next-day availability for most zip codes, including 33063, 33066, and 33073.
 

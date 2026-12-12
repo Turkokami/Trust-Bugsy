@@ -26,7 +26,7 @@ Bugsy’s protects Cypress Bend’s condos and homes in Pompano Beach from the m
 
 ## Why Cypress Bend homes need year-round coverage
 
-Cypress Bend is a established lakeside condo-and-home community in Pompano Beach, built around lakes and mature landscaping. The water keeps mosquitoes and midges breeding, and the grounds feed ant colonies that trail indoors.
+Cypress Bend is an established lakeside condo-and-home community in Pompano Beach, built around lakes and mature landscaping. The water keeps mosquitoes and midges breeding, and the grounds feed ant colonies that trail indoors.
 
 Iguanas work the lake banks, roof rats travel building chases and the canopy, and palmetto bugs push in after rain. Consistent exterior and common-area service keeps issues from spreading between units.
 

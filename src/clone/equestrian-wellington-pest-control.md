@@ -53,7 +53,7 @@ The estate residence still needs standard interior protection — baited and tre
 
 On a working farm, safety is non-negotiable. We build barn and paddock programs around targeted, low-impact methods and careful placement so horses, dogs, and barn cats are protected while the pests are not.
 
-## Why The Equestrian Preserve & Show Grounds chooses Bugsy’s
+## Why The Equestrian Preserve & Show Grounds choose Bugsy’s
 
 Bugsy’s Pest Solutions is a veteran-owned, family-operated company rooted right here in Palm Beach County — not a national franchise routing a truck through your street once a month. When you call, you reach the people who service your home. We’re Florida-licensed, personally accountable for every property in The Equestrian Preserve & Show Grounds, and built on the Marine Corps values of discipline, integrity, and follow-through.
 
