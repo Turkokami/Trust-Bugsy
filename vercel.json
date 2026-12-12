@@ -1010,27 +1010,27 @@
       "permanent": true
     },
     {
-      "source": "/tag/:slug*",
+      "source": "/tag/(.*)",
       "destination": "/blog/",
       "permanent": true
     },
     {
-      "source": "/category/:slug*",
+      "source": "/category/(.*)",
       "destination": "/blog/",
       "permanent": true
     },
     {
-      "source": "/author/:slug*",
+      "source": "/author/(.*)",
       "destination": "/about/",
       "permanent": true
     },
     {
-      "source": "/local_service/page/:n*",
+      "source": "/local_service/page/(.*)",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/page/:n*",
+      "source": "/page/(.*)",
       "destination": "/",
       "permanent": true
     },
