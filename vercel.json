@@ -1008,6 +1008,106 @@
       "source": "/wp-sitemap.xml",
       "destination": "/sitemap-index.xml",
       "permanent": true
+    },
+    {
+      "source": "/tag/:slug*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:slug*",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:slug*",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/local_service/page/:n*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/page/:n*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ant-control-lake-worth/",
+      "destination": "/lake-worth-beach-ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/ant-control/lake-worth-beach/",
+      "destination": "/lake-worth-beach-ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/cockroach-control-lake-worth/",
+      "destination": "/lake-worth-beach-cockroach-control/",
+      "permanent": true
+    },
+    {
+      "source": "/effective-pest-control-west-palm-beach/",
+      "destination": "/west-palm-beach-fl-pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-worth-beach-fl-pest-control/rat-control-extermination/",
+      "destination": "/lake-worth-beach-rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/pest-control/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pest-identification-west-palm-beach-lake-worth/",
+      "destination": "/pest-library/",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-control-boca-raton/",
+      "destination": "/boca-raton-rodent-control/",
+      "permanent": true
+    },
+    {
+      "source": "/service-area/st-lucie-county/",
+      "destination": "/port-st-lucie-fl-pest-control/",
+      "permanent": true
+    },
+    {
+      "source": "/service-type/ant-control/",
+      "destination": "/ant-control/",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-care/fire-ant-control/",
+      "destination": "/pest-library/fire-ants/",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-care/fire-ant-lawn-control/",
+      "destination": "/pest-library/fire-ants/",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-care/whitefly-control/",
+      "destination": "/pest-library/whiteflies/",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-care/lawn-insect-control/",
+      "destination": "/pest-library/",
+      "permanent": true
+    },
+    {
+      "source": "/lawn-care/",
+      "destination": "/pest-library/",
+      "permanent": true
     }
   ],
   "headers": [

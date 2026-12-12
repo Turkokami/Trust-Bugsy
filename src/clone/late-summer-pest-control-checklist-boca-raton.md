@@ -70,7 +70,7 @@ Professional help becomes necessary once nesting material, chewed wires, or drop
 
 ### How does professional treatment differ from DIY methods?
 
-**Residential pest control Boca Raton** service from Bugsy’s Pest Solutions covers a full interior and exterior treatment, not just spot-spraying. [cite-2](/residential-pest-control) Every visit targets entry points, nesting zones, and food sources around the entire property. That level of coverage is difficult to replicate with store-bought products alone.
+**Residential pest control Boca Raton** service from Bugsy’s Pest Solutions covers a full interior and exterior treatment, not just spot-spraying. Every visit targets entry points, nesting zones, and food sources around the entire property. That level of coverage is difficult to replicate with store-bought products alone.
 
 ### What happens if pests come back after treatment?
 

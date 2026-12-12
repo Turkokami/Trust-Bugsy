@@ -210,6 +210,6 @@ We use EPA-registered products applied by trained professionals who understand p
 
 Don’t let mosquitoes turn your backyard into a no-go zone. Whether you’re in [Coral Springs](/coral-springs-fl-pest-control/), [Deerfield Beach](/deerfield-beach-fl-pest-control/), or [Miramar](/miramar-fl-pest-control/), our team at Bugsy’s Pest Solutions can help you reclaim your outdoor space.
 
-Our mosquito control programs are tailored to South Florida’s unique challenges and provide effective, long-lasting protection for your family. Contact us today at [(561) 654-8998](<tel:(561) 654-8998>) to [schedule your consultation](/contact) and take the first step toward a mosquito-free backyard.
+Our mosquito control programs are tailored to South Florida’s unique challenges and provide effective, long-lasting protection for your family. Contact us today at [(561) 654-8998](<tel:(561) 654-8998>) to [schedule your consultation](/contact/) and take the first step toward a mosquito-free backyard.
 
 Remember, effective mosquito control requires ongoing attention and professional expertise. Let Bugsy’s Pest Solutions help you enjoy your outdoor space without the constant annoyance and health risks of mosquitoes.
