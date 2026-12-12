@@ -124,7 +124,8 @@ const graph = buildGraph({ path, title: fullTitle, description, crumbs, service,
         var track = c.querySelector('.tc-track'), prev = c.querySelector('.tc-prev'), next = c.querySelector('.tc-next');
         var step = function () { var s = track.querySelector('.tc-slide'); return s ? s.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 16) : track.clientWidth; };
         var atEnd = function () { return track.scrollLeft + track.clientWidth >= track.scrollWidth - 4; };
-        var go = function (d) { if (d > 0 && atEnd()) track.scrollTo({ left: 0 }); else if (d < 0 && track.scrollLeft < 4) track.scrollTo({ left: track.scrollWidth }); else track.scrollBy({ left: d * step() }); };
+        var how = still ? 'auto' : 'smooth';
+        var go = function (d) { if (d > 0 && atEnd()) track.scrollTo({ left: 0, behavior: how }); else if (d < 0 && track.scrollLeft < 4) track.scrollTo({ left: track.scrollWidth, behavior: how }); else track.scrollBy({ left: d * step(), behavior: how }); };
         var fit = function () { var over = track.scrollWidth > track.clientWidth + 4; prev.hidden = next.hidden = !over; return over; };
         prev.addEventListener('click', function () { go(-1); });
         next.addEventListener('click', function () { go(1); });

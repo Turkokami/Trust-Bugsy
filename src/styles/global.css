@@ -374,7 +374,10 @@ a, button, summary, select, input, textarea { touch-action: manipulation; }
 
 /* ---------- Sliders (plan badges, reviews, portfolio) ---------- */
 .tb-carousel { position: relative; margin: 1.2rem 0; --gap: 1rem; }
-.tc-track { display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: .3rem .1rem 1rem; }
+/* No CSS scroll-behavior:smooth here: with snap points it animates a scroll on
+   load, which Chrome treats as user scrolling and stops measuring LCP
+   (Lighthouse NO_LCP). The arrows/autoplay ask for smooth scrolling in JS. */
+.tc-track { display: flex; gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: .3rem .1rem 1rem; }
 .tc-track::-webkit-scrollbar { display: none; }
 .tc-slide { flex: 0 0 calc((100% - (var(--per) - 1) * var(--gap)) / var(--per)); scroll-snap-align: start; min-width: 0; }
 .tb-carousel[data-per="3"] { --per: 3; }
@@ -425,4 +428,3 @@ a, button, summary, select, input, textarea { touch-action: manipulation; }
 .rn-card img { width: 100%; height: 170px; object-fit: cover; display: block; }
 .rn-card h3 { font-size: 1.05rem; margin: .8rem 1rem .4rem; }
 .rn-card p { margin: 0 1rem 1rem; color: var(--muted); font-size: .92rem; }
-@media (prefers-reduced-motion: reduce) { .tc-track { scroll-behavior: auto; } }
