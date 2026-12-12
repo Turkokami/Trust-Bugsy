@@ -8,7 +8,7 @@ on the new site until the owner confirms it, because the build invents no facts.
 - **Headquarters (17):** Lake Worth Beach is the main office. Broward city pages now call Pompano Beach "our Pompano Beach office", not the base.
 - **Hours (4, Lake Worth Beach):** Mon–Fri, 8 am – 5 pm. Now in the footer and the search data.
 - **Prices and terms (7, 25):** everything on the live trustbugsy.com is current and the copy pulls straight from it. (Checked the live sitemap on 11 Dec: no page has changed since the 23 Nov copy.)
-- **Form inbox (12, 32):** all quote forms now send to contact@trustbugsy.com (through FormSubmit). The first real submission sends a one-time activation email to that inbox, and someone must click it before leads start arriving.
+- **Form inbox (12, 32):** all quote forms send to contact@trustbugsy.com through the site's own /api/lead function and Resend (from leads@trustbugsy.com, reply-to the customer). No activation step; delivery shows in Resend → Emails. FormSubmit removed.
 - **Fixed without needing the owner:** "a established"/"a exclusive", "Protect your The Cove property", "chooses" with plural neighbourhood names, Oakland Park direction (Pompano is north), BB&T Center renamed Amerant Bank Arena, "[Phone Number]" placeholder and "Bugsy's Pest Control" in the bed bug post, the leftover table placeholder in the cockroach post, the three made-up citations and "crustacean numbers" in the eco-friendly post, and the broken "options" link in the emergency post.
 
 ## Still open
